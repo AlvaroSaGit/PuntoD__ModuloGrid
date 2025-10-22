@@ -1,0 +1,10 @@
+/*Se crearan las columnas especificas*/
+header{
+    display: grid;
+    grid-template-columns: repeat(5,1fr);
+}
+/*Se ajusta el tamaño de la imagen*/
+.header__logo > img{
+    width: 100px;
+    align-self: center;
+}
