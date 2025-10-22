@@ -48,7 +48,7 @@ main>h2{
 }
 
 
-/*MAIN*/
+/*-------TITULO CAMBIANTE DE COLORES-------*/
 
 main>h2:hover{
     /*Animacion*/
@@ -72,14 +72,16 @@ main>h2:hover{
     grid-template-rows: 1fr 250px 1fr;
     /*Espaciado entre los items*/
     gap: 20px;
+    /*Alineamiento*/
     justify-items: center;
     align-items: center;
     /*Visualmente para el hover*/
     border-radius: 20px;
     transition: 0.5s;
     padding: 10px;
+    /*Cursosr*/
+    cursor: pointer;
 }
-
 /*Centra el titulo de las tarjetas*/
 .tarjeta > h1{
     text-align: center;
@@ -93,3 +95,24 @@ main>h2:hover{
     border-radius: 20px;
 }
 
+/*-----TESTIMONIO-------*/
+
+/*Aplicando grid template areas*/
+.tarjeta__testimonio{
+    grid-template-areas: "titulo"
+    "imagen"
+    "reseña";
+}
+
+/*Grid area*/
+.tarjeta__testimonio > h2{
+    grid-area: titulo;
+}
+
+.tarjeta__testimonio > img{
+    grid-area: imagen;
+}
+
+.tarjeta__testimonio > p{
+    grid-area: reseña;
+}

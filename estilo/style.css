@@ -54,3 +54,9 @@ body{
     transform: scale3d(1.1,1.1,1.1);
     box-shadow: 0px 0px 15px var(--box-shadow);
 }
+/*Quitar el transform*/
+.tarjeta__testimonio:hover{
+    transform: none;
+    /*Quitar el pointer*/
+    cursor: initial;
+}

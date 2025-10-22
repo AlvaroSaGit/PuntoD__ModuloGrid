@@ -6,6 +6,7 @@
 h1,h2,h3,a{
     font-family: "Roboto Mono", monospace;
     color: black;
+    text-align: center;
 }
 p{
     font-family: "Quicksand", sans-serif;
