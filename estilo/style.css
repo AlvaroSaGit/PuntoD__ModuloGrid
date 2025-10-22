@@ -30,7 +30,7 @@ body{
 .container{
     display: grid;
     /*Espaciado entre las 3 secciones*/
-    gap: 20px;
+    gap: 25px;
     /*Se repetira, procurara la propiedad auto-fit para el contenido
     el minmax para repartir por fraccion y el minimo de la fila*/
     grid-template-rows: repeat(auto-fit, minmax(100px, 1fr));
@@ -47,9 +47,10 @@ body{
     background-color: var(--primario);
 }
 
-
 /*MAIN*/
 
-main>h2:hover{
-    animation:cambiocolor 5s infinite;
+/*TARJETA*/
+.tarjeta:hover{
+    transform: scale3d(1.1,1.1,1.1);
+    box-shadow: 0px 0px 15px var(--box-shadow);
 }
