@@ -1,0 +1,41 @@
+footer{
+    display: grid;
+    gap: 20px;
+    grid-template-columns: repeat(2,1fr);
+    grid-template-areas: "derecho redes"
+    "derechotexto redestexto"
+    "contacto redestexto"
+    "contactotexto redestexto";
+    padding: 30px;
+}
+/*UBICACION DE CADA ELEMENTO*/
+.derecho{
+    grid-area: derecho;
+}
+
+.derecho__texto{
+    grid-area: derechotexto;
+}
+
+.contacto{
+    grid-area: contacto;
+}
+
+.contacto__texto{
+    grid-area: contactotexto;
+}
+
+.redes{
+    grid-area: redes;
+}
+
+.redes__texto{
+    grid-area: redestexto;
+}
+/*TITULOS Y TEXTO*/
+footer > h2{
+    justify-self: start;
+}
+footer > p{
+    width: 60%;
+}

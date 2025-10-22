@@ -1,6 +1,7 @@
 @import url(header.css);
 @import url(main.css);
 @import url(fontfamily.css);
+@import url(footer.css);
 /*Se establece todo a 0*/
 *{
     padding: 0;
@@ -54,9 +55,20 @@ body{
     transform: scale3d(1.1,1.1,1.1);
     box-shadow: 0px 0px 15px var(--box-shadow);
 }
+/*Testimonios*/
 /*Quitar el transform*/
 .tarjeta__testimonio:hover{
     transform: none;
-    /*Quitar el pointer*/
+    /*Quitar el pointer y dejarlo en su valor inicial*/
     cursor: initial;
+}
+
+/*---FORMULARIO---*/
+
+.boton{
+    cursor: pointer;
+}
+
+.boton:hover{
+    transform: initial;
 }

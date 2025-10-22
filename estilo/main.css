@@ -99,9 +99,10 @@ main>h2:hover{
 
 /*Aplicando grid template areas*/
 .tarjeta__testimonio{
-    grid-template-areas: "titulo"
-    "imagen"
-    "reseña";
+    grid-template-areas: "titulo titulo titulo titulo"
+    "imagen imagen imagen imagen"
+    "estrella1 estrella2 estrella3 estrella4"
+    "reseña reseña reseña reseña";
 }
 
 /*Grid area*/
@@ -115,4 +116,53 @@ main>h2:hover{
 
 .tarjeta__testimonio > p{
     grid-area: reseña;
+}
+/*ESTRELLAS*/
+.estrella:nth-child(1){
+    grid-area: estrella1;
+}
+.estrella:nth-child(2){
+    grid-area: estrella2;
+}
+.estrella:nth-child(3){
+    grid-area: estrella3;
+}
+.estrella:nth-child(4){
+    grid-area: estrella4;
+}
+
+/*-----FORMULARIO-------*/
+
+.formulario{
+    display: grid;
+    gap: 20px;
+    grid-template-columns: repeat(200px,1fr);
+}
+
+/*Campo*/
+/*Label*/
+.formulario label{
+    justify-self: end;
+    align-self: center;
+}
+
+/*INPUT*/
+.formulario input{
+    width: 300px;
+    /*Redondear border y quitar estilo del border*/
+    border-radius: 20px;
+    border-style: none;
+    padding: 10px;
+}
+
+/*Boton del formulario que ocupe las 2 columnas*/
+.formulario button{
+    grid-column: span 2;
+    border-style: none;
+    padding: 10px;
+}
+
+/*Efecto de boton*/
+.formulario button:hover{
+    color: white;
 }
