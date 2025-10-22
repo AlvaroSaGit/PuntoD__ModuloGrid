@@ -39,3 +39,8 @@ footer > h2{
 footer > p{
     width: 60%;
 }
+
+.redes__texto{
+    display: grid;
+    justify-items: start;
+}
