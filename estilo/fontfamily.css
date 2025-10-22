@@ -10,3 +10,10 @@ h1,h2,h3,a{
 p{
     font-family: "Quicksand", sans-serif;
 }
+
+/*Animacion para cambio de color de las letras*/
+@keyframes cambiocolor{
+    0%{text-shadow: 1px 4px rgba(255, 0, 0, 0.445);}
+    50%{text-shadow: 1px 4px rgba(0, 128, 0, 0.329);}
+    100%{text-shadow: 1px 4px rgba(255, 217, 0, 0.438);}
+}

@@ -1,4 +1,5 @@
 @import url(header.css);
+@import url(main.css);
 @import url(fontfamily.css);
 /*Se establece todo a 0*/
 *{
@@ -16,6 +17,7 @@
     --letra1:gray;
     /*Box-shadow*/
     --box-shadow:rgb(166, 197, 255);
+    --letra-shadow:rgb(231, 123, 22);
 }
 
 /*Tamaño a body*/
@@ -27,6 +29,8 @@ body{
 /*Grid adaptativo para el header, main y footer*/
 .container{
     display: grid;
+    /*Espaciado entre las 3 secciones*/
+    gap: 20px;
     /*Se repetira, procurara la propiedad auto-fit para el contenido
     el minmax para repartir por fraccion y el minimo de la fila*/
     grid-template-rows: repeat(auto-fit, minmax(100px, 1fr));
@@ -41,4 +45,11 @@ body{
 }
 .boton{
     background-color: var(--primario);
+}
+
+
+/*MAIN*/
+
+main>h2:hover{
+    animation:cambiocolor 5s infinite;
 }

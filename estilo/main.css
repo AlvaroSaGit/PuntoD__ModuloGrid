@@ -1,0 +1,48 @@
+/*MAIN*/
+main{
+    display: grid;
+    grid-template-rows: repeat(1,1fr);
+    gap: 40px;
+}
+/*TItulo*/
+.titulo{
+    align-self: center;
+    justify-self: center;
+}
+
+
+/*BANNER*/
+main > .banner {
+    justify-self: center;
+    align-self: center;
+    text-align: center;
+}
+/*Ubicar los items en la misma fila*/
+.banner{
+    grid-row: 2 / 2;
+    grid-column: 1 / 1;
+}
+
+/*Titulo del banner*/
+main>h2{
+    transition: 0.5s;
+    font-size: 2.5rem;
+    /*Espaciado entre letras*/
+    letter-spacing: 4px;
+}
+
+
+/*IMAGEN*/
+[alt="imagen"]{
+    /*Asegurar que quede por debajo*/
+    z-index: -1;
+    border-radius: 30px;
+    /*La opacidad de la imagen*/
+    opacity: 0.7;
+    box-shadow: 1px 1px 10px rgb(124, 124, 124);
+}
+
+/*variante para aumentarle el tamaño de la letra*/
+.boton--letrasize > p{
+    font-size: 1.4rem;
+}
