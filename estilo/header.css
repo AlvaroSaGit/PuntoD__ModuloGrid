@@ -1,4 +1,3 @@
-
 /*Se crearan las columnas especificas*/
 header{
     display: grid;
@@ -21,7 +20,7 @@ header{
 /*La ubicación y tecnica de capas para una decoracion circular*/
 .header__logo{
     grid-column: 1 / 2;
-    grid-row: 1/1;
+    grid-row: 1 / 1;
     z-index: 1;
     align-self: center;
     justify-self: start;
@@ -29,14 +28,48 @@ header{
 /*Ubicacion de la decoracion*/
 .logo__decoracion{
     grid-column: 1 / 2;
-    grid-row: 1/1;
+    grid-row: 1 / 1;
     z-index: 0;
     align-self: center;
     justify-self: start;
 }
 
 /*Centrar todos los link*/
-header > a{
+header a{
+    /*Centrar*/
     align-self: center;
     justify-self: center;
+    text-decoration: none;
+    font-size: 1.3rem;
+    /*Transicion para el hover*/
+    transition: 0.4s;
+}
+
+/*BOTON EN CONTACTO*/
+
+.boton{
+    display: flex;
+    /*Alinearse a si mismo*/
+    justify-self: center;
+    align-self: center;
+    /*Alinear texto con flex*/
+    justify-content: center;
+    align-items: center;
+}
+
+.boton{
+    width: 150px;
+    height: 40px;
+    border-radius: 25px;
+    transition: 0.5s;
+}
+
+.boton:hover{
+    box-shadow: 0px 0px 10px var(--box-shadow);
+    transform: scale3d(1.1, 1.1, 1.1);
+}
+
+/*El mouse por encima, aumenta el tamaño*/
+header > a:hover{
+    transform: scale3d(1.1, 1.1, 1.1);
 }

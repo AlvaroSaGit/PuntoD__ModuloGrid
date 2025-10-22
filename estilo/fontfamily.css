@@ -1,0 +1,12 @@
+
+/*Para titulos y cuerpo*/
+
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap');
+
+h1,h2,h3,a{
+    font-family: "Roboto Mono", monospace;
+    color: black;
+}
+p{
+    font-family: "Quicksand", sans-serif;
+}

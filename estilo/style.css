@@ -1,19 +1,28 @@
 @import url(header.css);
+@import url(fontfamily.css);
 /*Se establece todo a 0*/
 *{
     padding: 0;
     margin: 0;
     box-sizing: border-box;
+    font-family: "Roboto", sans-serif;
 }
 
 :root{
+    /*Colores*/
     --primario:steelblue;
+    --fondo:rgba(218, 218, 218, 0.322);
+    /*Colores para letras*/
+    --letra1:gray;
+    /*Box-shadow*/
+    --box-shadow:rgb(166, 197, 255);
 }
 
 /*Tamaño a body*/
 body{
     height: 100vh;
     width: 100%;
+    background-color: var(--fondo);
 }
 /*Grid adaptativo para el header, main y footer*/
 .container{
@@ -25,5 +34,11 @@ body{
 
 /*HEADER ESTILO*/
 .logo__decoracion{
+    background-color: var(--primario);
+}
+.header a{
+    color: var(--letra1);
+}
+.boton{
     background-color: var(--primario);
 }
