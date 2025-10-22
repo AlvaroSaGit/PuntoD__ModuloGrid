@@ -5,6 +5,11 @@
     margin: 0;
     box-sizing: border-box;
 }
+
+:root{
+    --primario:steelblue;
+}
+
 /*Tamaño a body*/
 body{
     height: 100vh;
@@ -13,5 +18,12 @@ body{
 /*Grid adaptativo para el header, main y footer*/
 .container{
     display: grid;
+    /*Se repetira, procurara la propiedad auto-fit para el contenido
+    el minmax para repartir por fraccion y el minimo de la fila*/
     grid-template-rows: repeat(auto-fit, minmax(100px, 1fr));
+}
+
+/*HEADER ESTILO*/
+.logo__decoracion{
+    background-color: var(--primario);
 }
